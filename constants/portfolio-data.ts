@@ -197,11 +197,19 @@ export const projectsData: IProjectDataElement = {
   title: 'Projects',
   projects: [
     {
-      title: 'VB Profile',
+      title: 'SplitParty',
       description:
-        'VB Profile is my personal developer portfolio, showcasing projects, technical skills, and professional experience in building dynamic and responsive web applications.',
-      technologies: ['Next.js', 'TS', 'Tailwind'],
-      link: 'https://vb-profile.netlify.app/',
+        'SplitParty is a mobile-first app for splitting expenses with friends. Create a room, invite friends with a link or code, and log shared expenses to see who owes whom and how much.',
+      technologies: [
+        'React',
+        'TS',
+        'Vite',
+        'TanStack Query',
+        'Cloudflare Workers',
+        'D1',
+        'Durable Objects',
+      ],
+      link: 'https://app.splitparty.workers.dev/',
     },
     {
       title: 'Farang E-Commerce',
